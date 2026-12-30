@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T00:03:10.540Z",
+  "title": "Design System: Pawn Drive",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm white",
+        "tonalRamp": [
+          "oklch(15% 0.0026 106.45)",
+          "oklch(26% 0.0026 106.45)",
+          "oklch(38% 0.0026 106.45)",
+          "oklch(49% 0.0026 106.45)",
+          "oklch(61% 0.0026 106.45)",
+          "oklch(72% 0.0026 106.45)",
+          "oklch(84% 0.0026 106.45)",
+          "oklch(95% 0.0026 106.45)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "White",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0)",
+          "oklch(26% 0.0000 0)",
+          "oklch(38% 0.0000 0)",
+          "oklch(49% 0.0000 0)",
+          "oklch(61% 0.0000 0)",
+          "oklch(72% 0.0000 0)",
+          "oklch(84% 0.0000 0)",
+          "oklch(95% 0.0000 0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0063 134.95)",
+          "oklch(26% 0.0063 134.95)",
+          "oklch(38% 0.0063 134.95)",
+          "oklch(49% 0.0063 134.95)",
+          "oklch(61% 0.0063 134.95)",
+          "oklch(72% 0.0063 134.95)",
+          "oklch(84% 0.0063 134.95)",
+          "oklch(95% 0.0063 134.95)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted gray",
+        "tonalRamp": [
+          "oklch(15% 0.0118 131.46)",
+          "oklch(26% 0.0118 131.46)",
+          "oklch(38% 0.0118 131.46)",
+          "oklch(49% 0.0118 131.46)",
+          "oklch(61% 0.0118 131.46)",
+          "oklch(72% 0.0118 131.46)",
+          "oklch(84% 0.0118 131.46)",
+          "oklch(95% 0.0118 131.46)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Pale gray",
+        "tonalRamp": [
+          "oklch(15% 0.0081 114.23)",
+          "oklch(26% 0.0081 114.23)",
+          "oklch(38% 0.0081 114.23)",
+          "oklch(49% 0.0081 114.23)",
+          "oklch(61% 0.0081 114.23)",
+          "oklch(72% 0.0081 114.23)",
+          "oklch(84% 0.0081 114.23)",
+          "oklch(95% 0.0081 114.23)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Forest green",
+        "tonalRamp": [
+          "oklch(15% 0.0680 153.34)",
+          "oklch(26% 0.0680 153.34)",
+          "oklch(38% 0.0680 153.34)",
+          "oklch(49% 0.0680 153.34)",
+          "oklch(61% 0.0680 153.34)",
+          "oklch(72% 0.0680 153.34)",
+          "oklch(84% 0.0680 153.34)",
+          "oklch(95% 0.0680 153.34)"
+        ]
+      },
+      "sage": {
+        "role": "primary",
+        "displayName": "Sage",
+        "tonalRamp": [
+          "oklch(15% 0.0543 138.87)",
+          "oklch(26% 0.0543 138.87)",
+          "oklch(38% 0.0543 138.87)",
+          "oklch(49% 0.0543 138.87)",
+          "oklch(61% 0.0543 138.87)",
+          "oklch(72% 0.0543 138.87)",
+          "oklch(84% 0.0543 138.87)",
+          "oklch(95% 0.0543 138.87)"
+        ]
+      },
+      "cream": {
+        "role": "primary",
+        "displayName": "Cream",
+        "tonalRamp": [
+          "oklch(15% 0.0266 99.91)",
+          "oklch(26% 0.0266 99.91)",
+          "oklch(38% 0.0266 99.91)",
+          "oklch(49% 0.0266 99.91)",
+          "oklch(61% 0.0266 99.91)",
+          "oklch(72% 0.0266 99.91)",
+          "oklch(84% 0.0266 99.91)",
+          "oklch(95% 0.0266 99.91)"
+        ]
+      },
+      "current": {
+        "role": "primary",
+        "displayName": "Pale green",
+        "tonalRamp": [
+          "oklch(15% 0.0385 140.47)",
+          "oklch(26% 0.0385 140.47)",
+          "oklch(38% 0.0385 140.47)",
+          "oklch(49% 0.0385 140.47)",
+          "oklch(61% 0.0385 140.47)",
+          "oklch(72% 0.0385 140.47)",
+          "oklch(84% 0.0385 140.47)",
+          "oklch(95% 0.0385 140.47)"
+        ]
+      },
+      "current-ink": {
+        "role": "primary",
+        "displayName": "Dark green",
+        "tonalRamp": [
+          "oklch(15% 0.0682 153.10)",
+          "oklch(26% 0.0682 153.10)",
+          "oklch(38% 0.0682 153.10)",
+          "oklch(49% 0.0682 153.10)",
+          "oklch(61% 0.0682 153.10)",
+          "oklch(72% 0.0682 153.10)",
+          "oklch(84% 0.0682 153.10)",
+          "oklch(95% 0.0682 153.10)"
+        ]
+      },
+      "hover": {
+        "role": "neutral",
+        "displayName": "Charcoal",
+        "tonalRamp": [
+          "oklch(15% 0.0116 135.00)",
+          "oklch(26% 0.0116 135.00)",
+          "oklch(38% 0.0116 135.00)",
+          "oklch(49% 0.0116 135.00)",
+          "oklch(61% 0.0116 135.00)",
+          "oklch(72% 0.0116 135.00)",
+          "oklch(84% 0.0116 135.00)",
+          "oklch(95% 0.0116 135.00)"
+        ]
+      },
+      "track": {
+        "role": "neutral",
+        "displayName": "Switch gray",
+        "tonalRamp": [
+          "oklch(15% 0.0067 115.71)",
+          "oklch(26% 0.0067 115.71)",
+          "oklch(38% 0.0067 115.71)",
+          "oklch(49% 0.0067 115.71)",
+          "oklch(61% 0.0067 115.71)",
+          "oklch(72% 0.0067 115.71)",
+          "oklch(84% 0.0067 115.71)",
+          "oklch(95% 0.0067 115.71)"
+        ]
+      },
+      "error": {
+        "role": "secondary",
+        "displayName": "Brick red",
+        "tonalRamp": [
+          "oklch(15% 0.1243 31.52)",
+          "oklch(26% 0.1243 31.52)",
+          "oklch(38% 0.1243 31.52)",
+          "oklch(49% 0.1243 31.52)",
+          "oklch(61% 0.1243 31.52)",
+          "oklch(72% 0.1243 31.52)",
+          "oklch(84% 0.1243 31.52)",
+          "oklch(95% 0.1243 31.52)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "title": {
+        "displayName": "Title",
+        "purpose": "Pawn Drive wordmark"
+      },
+      "message": {
+        "displayName": "Message",
+        "purpose": "Plain text input"
+      },
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Result headings"
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Primary action"
+      },
+      "binary": {
+        "displayName": "Binary",
+        "purpose": "Bits grouped by turn"
+      },
+      "notation": {
+        "displayName": "Notation",
+        "purpose": "PGN moves"
+      },
+      "decoded": {
+        "displayName": "Decoded",
+        "purpose": "Recovered text"
+      }
+    },
+    "shadows": [
+      {
+        "name": "selection",
+        "value": "0 1px 4px #33392c1a, 0 1px 1px #35382f09",
+        "purpose": "Selected mode"
+      },
+      {
+        "name": "navigation",
+        "value": "0 4px 18px #202c1b14",
+        "purpose": "Presentation controls"
+      },
+      {
+        "name": "shortcuts",
+        "value": "0 6px 28px #1b2e1821",
+        "purpose": "Keyboard shortcut popover"
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-color",
+        "value": "160ms",
+        "purpose": "Button hover"
+      },
+      {
+        "name": "mode",
+        "value": "180ms",
+        "purpose": "Slide the mode selection"
+      },
+      {
+        "name": "track",
+        "value": "140ms",
+        "purpose": "Advance playback progress"
+      },
+      {
+        "name": "controls",
+        "value": "200ms",
+        "purpose": "Fade presentation controls"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stacked workspace (max-width)",
+        "value": "860px"
+      },
+      {
+        "name": "narrow desktop (max-width)",
+        "value": "1000px"
+      },
+      {
+        "name": "short desktop (max-height)",
+        "value": "750px"
+      },
+      {
+        "name": "stacked workspace (max-aspect-ratio)",
+        "value": "9/10"
+      },
+      {
+        "name": "portrait presentation (max-aspect-ratio)",
+        "value": "4/5"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Submit the message or notation.",
+      "html": "<button type=\"button\" class=\"ds-primary\" aria-label=\"Encode\">Encode<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m12 5 7 7-7 7\"></path></svg></button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;background:transparent;color:var(--ink,#20221f);padding:0;border:0;font-family:var(--font-geist-sans, Geist), sans-serif;transition:background-color .16s,color .16s,transform .15s}.ds-primary:focus-visible{outline:2px solid var(--accent,#356043);outline-offset:3px}.ds-primary:enabled:active{transform:scale(.98)}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none}}.ds-primary{background:var(--ink,#20221f);color:white;height:48px;width:100%;gap:9px;border-radius:8px;font-size:15px;font-weight:520;letter-spacing:-.01em}.ds-primary:enabled:hover{background:#363a34}.ds-primary:disabled{background:#30322e;color:#f8f9f6;cursor:default}"
+    },
+    {
+      "name": "Play",
+      "kind": "button",
+      "refersTo": "button-play",
+      "description": "Start or pause playback.",
+      "html": "<button type=\"button\" class=\"ds-play\" aria-label=\"Play\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\"></path></svg></button>",
+      "css": ".ds-play{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;background:transparent;color:var(--ink,#20221f);padding:0;border:0;font-family:var(--font-geist-sans, Geist), sans-serif;transition:background-color .16s,color .16s,transform .15s}.ds-play:focus-visible{outline:2px solid var(--accent,#356043);outline-offset:3px}.ds-play:enabled:active{transform:scale(.98)}@media(prefers-reduced-motion:reduce){.ds-play{transition:none}}.ds-play{background:var(--ink,#20221f);color:white;height:42px;width:42px;border-radius:50%}.ds-play:enabled:hover{background:#363a34}.ds-play svg{margin-left:2px}.ds-play:disabled{background:#eaece6;color:#797f74;cursor:default}"
+    },
+    {
+      "name": "Step",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "Step forward by one turn.",
+      "html": "<button type=\"button\" class=\"ds-icon\" aria-label=\"Next turn\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"></path></svg></button>",
+      "css": ".ds-icon{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;background:transparent;color:var(--ink,#20221f);padding:0;border:0;font-family:var(--font-geist-sans, Geist), sans-serif;transition:background-color .16s,color .16s,transform .15s}.ds-icon:focus-visible{outline:2px solid var(--accent,#356043);outline-offset:3px}.ds-icon:enabled:active{transform:scale(.98)}@media(prefers-reduced-motion:reduce){.ds-icon{transition:none}}.ds-icon{width:34px;height:34px;border-radius:6px}.ds-icon:enabled:hover{background:#eeeeea}.ds-icon:disabled{color:#a2a59d;cursor:default}"
+    },
+    {
+      "name": "Inline action",
+      "kind": "button",
+      "refersTo": "button-inline",
+      "description": "Offer a secondary action inside the editor.",
+      "html": "<button type=\"button\" class=\"ds-inline\" aria-label=\"Paste\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"></rect><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"></path></svg>Paste</button>",
+      "css": ".ds-inline{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;background:transparent;color:var(--ink,#20221f);padding:0;border:0;font-family:var(--font-geist-sans, Geist), sans-serif;transition:background-color .16s,color .16s,transform .15s}.ds-inline:focus-visible{outline:2px solid var(--accent,#356043);outline-offset:3px}.ds-inline:enabled:active{transform:scale(.98)}@media(prefers-reduced-motion:reduce){.ds-inline{transition:none}}.ds-inline{gap:6px;height:25px;font-size:13px;font-weight:500;color:var(--muted,#696d66)}.ds-inline:enabled:hover{color:var(--ink,#20221f)}"
+    },
+    {
+      "name": "Presentation",
+      "kind": "button",
+      "refersTo": "button-presentation",
+      "description": "Open the recording view.",
+      "html": "<button type=\"button\" class=\"ds-presentation\" aria-label=\"Presentation\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15.033 9.44a.647.647 0 0 1 0 1.12l-4.065 2.352a.645.645 0 0 1-.968-.56V7.648a.645.645 0 0 1 .967-.56z\"></path><path d=\"M12 17v4\"></path><path d=\"M8 21h8\"></path><rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\"></rect></svg>Presentation<kbd>P</kbd></button>",
+      "css": ".ds-presentation{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;background:transparent;color:var(--ink,#20221f);padding:0;border:0;font-family:var(--font-geist-sans, Geist), sans-serif;transition:background-color .16s,color .16s,transform .15s}.ds-presentation:focus-visible{outline:2px solid var(--accent,#356043);outline-offset:3px}.ds-presentation:enabled:active{transform:scale(.98)}@media(prefers-reduced-motion:reduce){.ds-presentation{transition:none}}.ds-presentation{font-size:14px;font-weight:500;gap:8px;padding:7px 9px;border-radius:7px;color:#52564e}.ds-presentation:enabled:hover{background:#eeeeea}.ds-presentation kbd{font:12px var(--font-geist-mono, \"Geist Mono\"), monospace;padding:2px 6px;color:var(--muted,#696d66);border-radius:5px;border:1px solid var(--line,#e0e1db)}"
+    },
+    {
+      "name": "Message editor",
+      "kind": "input",
+      "refersTo": "editor",
+      "description": "Enter plain text and inspect its byte count.",
+      "html": "<div class=\"ds-editor\"><textarea aria-label=\"Message\" placeholder=\"Enter text to encode…\"></textarea><div>0 bytes</div></div>",
+      "css": ".ds-editor{border:1px solid #dcded6;background:white;border-radius:10px;transition:border-color .2s;color:var(--muted,#696d66);font:13px var(--font-geist-sans, Geist), sans-serif}.ds-editor:focus-within{border-color:#769172}.ds-editor textarea{display:block;width:100%;box-sizing:border-box;resize:none;border:0;background:transparent;color:var(--ink,#20221f);caret-color:var(--accent,#356043);font:17px/1.6 var(--font-geist-sans, Geist), sans-serif;letter-spacing:-.01em;outline:0;height:clamp(130px,20vh,216px);padding:18px 19px 10px}.ds-editor textarea::placeholder{color:#70736c}.ds-editor div{padding:9px 17px 12px 19px}@media(prefers-reduced-motion:reduce){.ds-editor{transition:none}}"
+    },
+    {
+      "name": "Mode switch",
+      "kind": "nav",
+      "refersTo": "mode-switch",
+      "description": "Select Encode or Decode.",
+      "html": "<div class=\"ds-mode\"><button aria-pressed=\"true\">Encode</button><button aria-pressed=\"false\">Decode</button></div>",
+      "css": ".ds-mode button{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;background:transparent;color:var(--ink,#20221f);padding:0;border:0;font-family:var(--font-geist-sans, Geist), sans-serif;transition:background-color .16s,color .16s,transform .15s}.ds-mode button:focus-visible{outline:2px solid var(--accent,#356043);outline-offset:3px}.ds-mode button:enabled:active{transform:scale(.98)}@media(prefers-reduced-motion:reduce){.ds-mode button{transition:none}}.ds-mode{display:flex;gap:4px;padding:4px;border-radius:9px;background:#edeee9}.ds-mode button{flex:1;padding:8px 0;color:#696d65;font-size:15px;font-weight:500;letter-spacing:-.015em;line-height:1.5;border-radius:6px}.ds-mode button:hover,.ds-mode button[aria-pressed=true]{color:var(--ink,#20221f)}.ds-mode button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #33392c1a, 0 1px 1px #35382f09}"
+    },
+    {
+      "name": "Current turn",
+      "kind": "custom",
+      "refersTo": "binary-current",
+      "description": "Mark the current group and underline padding.",
+      "html": "<div class=\"ds-bits\"><span>1010</span> <strong>1101</strong> 01<u>00</u></div>",
+      "css": ".ds-bits{font:15px/25px var(--font-geist-mono, \"Geist Mono\"), monospace;color:var(--ink,#20221f)}.ds-bits span{color:#636e5f}.ds-bits strong{display:inline-block;font-weight:400;border-radius:4px;padding:0 3px;background:#d7ebd3;color:#204b2f}.ds-bits u{text-decoration:underline dotted;color:#505f4a}"
+    },
+    {
+      "name": "Presentation controls",
+      "kind": "nav",
+      "refersTo": "stage-nav",
+      "description": "Select a view or step through a recording.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Presentation controls\"><button aria-label=\"View 1\" aria-pressed=\"true\">1</button><button aria-label=\"View 2\" aria-pressed=\"false\">2</button><button aria-label=\"View 3\" aria-pressed=\"false\">3</button><button aria-label=\"View 4\" aria-pressed=\"false\">4</button><button aria-label=\"Restart\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"></path><path d=\"M3 3v5h5\"></path></svg></button><button aria-label=\"Previous turn\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m15 18-6-6 6-6\"></path></svg></button><button aria-label=\"Play\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\"></path></svg></button><button aria-label=\"Next turn\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"></path></svg></button><button aria-label=\"Exit presentation\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"></path><path d=\"m6 6 12 12\"></path></svg></button></nav>",
+      "css": ".ds-nav button{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;background:transparent;color:var(--ink,#20221f);padding:0;border:0;font-family:var(--font-geist-sans, Geist), sans-serif;transition:background-color .16s,color .16s,transform .15s}.ds-nav button:focus-visible{outline:2px solid var(--accent,#356043);outline-offset:3px}.ds-nav button:enabled:active{transform:scale(.98)}@media(prefers-reduced-motion:reduce){.ds-nav button{transition:none}}.ds-nav{display:inline-flex;padding:4px;border-radius:10px;background:white;box-shadow:0 4px 18px #202c1b14}.ds-nav button{width:min(34px,10vw);height:34px;font-size:16px;border-radius:6px}.ds-nav button:hover{background:#eeeeea}.ds-nav button[aria-pressed=true]{background:#e7efe3;color:var(--accent,#356043)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The chessboard",
+    "overview": "The board is the largest field of color. A small pawn beside the wordmark repeats the shape of a piece on the board.\n\nThe editor and playback controls sit directly on warm white. In presentation mode the editor gives way to a single explanation that changes with the position.",
+    "keyCharacteristics": [
+      "Sage and cream squares with traditional pieces",
+      "Compact controls and unboxed results",
+      "Synchronized highlights for moves and bits"
+    ],
+    "rules": [
+      {
+        "name": "Highlighting the current turn",
+        "body": "Pair dark green text with a pale green fill on the active bit group or mapping cell. On the board, distinguish the origin and destination with two yellow-green squares.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep the current bit group visible as the output scrolls.",
+      "Do preserve the board's square proportions at every size."
+    ],
+    "donts": [
+      "Don't wrap individual results in raised cards.",
+      "Don't leave playback controls over a recording while idle."
+    ]
+  }
+}
